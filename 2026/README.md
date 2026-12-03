@@ -14,3 +14,5 @@ My hypothesis is that recursive CTEs and python-like list comprehensions will ma
 - [`unnest`](https://duckdb.org/docs/stable/sql/query_syntax/unnest)
 
 - [`read_csv`](https://duckdb.org/docs/stable/data/csv/overview) [`read_text`](https://duckdb.org/docs/stable/guides/file_formats/read_file) for loading data
+
+- [Window functions](https://duckdb.org/docs/2.0/sql/functions/window_functions) (needed `lag` for day 2)
