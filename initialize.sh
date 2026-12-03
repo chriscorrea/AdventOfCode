@@ -8,7 +8,7 @@ echo "Initializing $year Advent of Code directories"
 mkdir -p $year;
 mkdir -p $year/inputs
 
-while [ $day -le 25 ]
+while [ $day -le 12 ]
 do
     mkdir -p $year/$day
     ((day++))
